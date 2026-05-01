@@ -1,0 +1,12 @@
+:root {
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Manrope", sans-serif;
+  --color-bg: #f8f5ef;
+  --color-surface: #ffffff;
+  --color-deep: #0f2033;
+  --color-ink: #232c37;
+  --color-gold: #b48a4a;
+  --color-border: #dfd7ca;
+  --radius: 8px;
+  --container: min(1160px, calc(100% - 3rem));
+}

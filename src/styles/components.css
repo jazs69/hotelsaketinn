@@ -1,0 +1,262 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.site-header {
+  width: var(--container);
+  margin: 0 auto;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand {
+  display: flex;
+  gap: 0.6rem;
+  font-weight: 600;
+  align-items: center;
+}
+
+.brand-mark {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--color-gold);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-heading);
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.4rem;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.site-nav a.active {
+  color: var(--color-gold);
+}
+
+.menu-btn {
+  display: none;
+  border: 0;
+  background: none;
+}
+
+.call-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid var(--color-deep);
+  padding: 0.55rem 1rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.hero {
+  position: relative;
+  min-height: 74vh;
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  align-items: end;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 22, 36, 0.8), rgba(10, 22, 36, 0.28));
+}
+
+.hero-content {
+  position: relative;
+  width: var(--container);
+  margin: 0 auto;
+  padding: 0 0 4.5rem;
+  color: #fff;
+  max-width: 700px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.78rem;
+  margin-bottom: 0.8rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  margin: 0 0 0.7rem;
+  line-height: 1.03;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero-actions,
+.contact-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1.4rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.76rem;
+}
+
+.btn-primary {
+  background: var(--color-deep);
+  color: #fff;
+}
+
+.btn-ghost {
+  border: 1px solid currentColor;
+}
+
+.section {
+  width: var(--container);
+  margin: 0 auto;
+  padding: 5rem 0;
+}
+
+.section.alt {
+  background: #f1ede4;
+  width: 100%;
+  padding-inline: calc((100% - var(--container)) / 2);
+}
+
+.section-head {
+  margin-bottom: 2rem;
+  max-width: 640px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.image-card {
+  background: var(--color-surface);
+}
+
+.image-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.image-card div {
+  padding: 1rem;
+}
+
+.amenity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+
+.amenity-item {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 1.1rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.location-panel {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.mini-facts div {
+  border-top: 1px solid var(--color-border);
+  padding: 1rem 0;
+}
+
+.mini-facts span {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.contact-strip {
+  width: var(--container);
+  margin: 2rem auto 5rem;
+  background: var(--color-deep);
+  color: #fff;
+  padding: 3rem;
+}
+
+.site-footer {
+  width: var(--container);
+  margin: 0 auto;
+  padding: 2.2rem 0;
+  border-top: 1px solid var(--color-border);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.copyright {
+  grid-column: span 2;
+  font-size: 0.86rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 960px) {
+  .site-nav,
+  .call-cta {
+    display: none;
+  }
+
+  .menu-btn {
+    display: inline-flex;
+  }
+
+  .card-grid,
+  .amenity-grid,
+  .gallery-grid,
+  .location-panel,
+  .site-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .section.alt {
+    padding-inline: 1.5rem;
+  }
+
+  .contact-strip {
+    padding: 2rem 1.5rem;
+  }
+}
