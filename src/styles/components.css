@@ -44,6 +44,8 @@
   display: none;
   border: 0;
   background: none;
+  color: var(--color-ink);
+  cursor: pointer;
 }
 
 .call-cta {
@@ -234,6 +236,55 @@ h2 {
   opacity: 0.8;
 }
 
+.mobile-nav {
+  position: fixed;
+  inset: 82px 0 0;
+  background: var(--color-surface);
+  z-index: 20;
+  transform: translateY(-110%);
+  transition: transform 220ms ease;
+  padding: 1rem 1.5rem 2rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mobile-nav.open {
+  transform: translateY(0);
+}
+
+.mobile-nav-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+}
+
+.mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mobile-nav-links a {
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.9rem 0.1rem;
+  font-size: 1.05rem;
+  font-family: var(--font-heading);
+}
+
+.mobile-nav-links a.active {
+  color: var(--color-gold);
+}
+
+.mobile-book-btn {
+  margin-top: auto;
+  width: 100%;
+}
+
 @media (max-width: 960px) {
   .site-nav,
   .call-cta {
@@ -242,6 +293,8 @@ h2 {
 
   .menu-btn {
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .card-grid,
@@ -258,5 +311,18 @@ h2 {
 
   .contact-strip {
     padding: 2rem 1.5rem;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: var(--color-bg);
+  }
+}
+
+@media (min-width: 961px) {
+  .mobile-nav {
+    display: none;
   }
 }

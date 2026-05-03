@@ -2,8 +2,8 @@ export const hotelDetails = {
   name: "Hotel Saket Inn",
   tagline: "Contemporary comfort in the heart of Saket Nagar, Bhopal",
   address: "5, Saket Nagar Main Rd, Habib Ganj, Bhopal, Madhya Pradesh 462024",
-  phone: "+91 87009 27703",
-  email: "reservations@hotelsaketinn.com",
+  phone: "+91 8349744732",
+  email: "hotelsaketinn@gmail.com",
   checkIn: "12:00 PM",
   checkOut: "11:00 AM",
   mapLink: "https://maps.google.com/?q=Hotel+Saket+Inn+Bhopal",
@@ -23,13 +23,15 @@ export const primaryAmenities = [
 export const roomTypes = [
   {
     name: "Deluxe King",
-    description: "Elegant room with king bed, work desk, and warm ambient lighting.",
+    description:
+      "Elegant room with king bed, work desk, and warm ambient lighting.",
     image:
       "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80",
   },
   {
     name: "Deluxe Twin",
-    description: "Refined twin-sharing layout designed for business and family travelers.",
+    description:
+      "Refined twin-sharing layout designed for business and family travelers.",
     image:
       "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
   },
